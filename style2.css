@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(216, 232, 216);
+    color: green;
+}
+
+body{
+    min-height: 100vh ;
+    display : flex ;
+    flex-direction : column ;
+}
+#heading{
+    font-size: 7vh;
+    font-family: cursive;
+    text-align: center;
+}
+#details{
+    display: flex;
+    justify-content: space-between;
+    font-size: 3vh ;
+}
+
+#start{
+    width: 6vw;
+    margin : 2vh ;
+    font-size : 4vh ; 
+    align-self: center ;
+}
+#content{
+    margin: 2vh ;
+    display : flex ;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 5vw;
+}
+#footer{
+    color: black;
+    margin-top : auto ; 
+}
+#text{
+    font-size : 3vh ;
+    width : 100% ;
+    flex-shrink: 1 ;
+    box-sizing: 40px;   
+}

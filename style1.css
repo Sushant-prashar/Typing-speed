@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(216, 232, 216);
+    color: green;
+}
+
+#heading{
+    display: flex ;
+    justify-content: center;
+    font-size: 10vh;
+}
+
+#option{
+    font-size: 5vh;
+}
+
+#timer{
+    font-size: 3vh;
+    display: block;
+    margin: 2vh;
+}
+
+#start{
+    font-size: 3vh;
+    display: block;
+    margin: 2vh;
+}
